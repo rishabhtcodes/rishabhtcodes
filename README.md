@@ -86,10 +86,6 @@ Frontend observability sandbox for inspecting synthetic endpoint probes, simulat
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rishabhtcodes&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Most used programming languages on GitHub" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/rishabhtcodes" width="100%" alt="GitHub contribution chart for rishabhtcodes" />
-</p>
-
 ---
 
 ## Connect With Me
@@ -99,16 +95,8 @@ Frontend observability sandbox for inspecting synthetic endpoint probes, simulat
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rishabhtcodes/">
-    <img src="https://img.shields.io/badge/LinkedIn-rishabhtcodes-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="https://rishabhtcodes.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-rishabhtcodes.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>&nbsp;
-  <a href="https://github.com/rishabhtcodes">
-    <img src="https://img.shields.io/badge/GitHub-rishabhtcodes-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>&nbsp;
-  <a href="mailto:rishabhtiwari3538@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rishabhtiwari3538%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=58a6ff" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/rishabhtcodes/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://rishabhtcodes.vercel.app/"><img src="./assets/badges/portfolio.svg" alt="Portfolio" /></a>&nbsp;
+  <a href="https://github.com/rishabhtcodes"><img src="./assets/badges/github.svg" alt="GitHub" /></a>&nbsp;
+  <a href="mailto:rishabhtiwari3538@gmail.com"><img src="./assets/badges/email.svg" alt="Email rishabhtiwari3538@gmail.com" /></a>
 </p>
