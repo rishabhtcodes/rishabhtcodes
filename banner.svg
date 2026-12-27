@@ -1,40 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-label="Hey, I'm Rishabh — building useful things for the web">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-label="Rishabh Kumar Tiwari — Full Stack Developer">
   <style>
     .bg { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
-    .line { stroke: #d8dee4; stroke-width: 1; opacity: 0.55; }
-    .dot { fill: #0969da; }
+    .grid-line { stroke: #d8dee4; stroke-width: 0.75; opacity: 0.65; }
     .accent { fill: #0969da; }
-    .greeting { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.02em; }
-    .sub { fill: #57606a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; }
-    .handle { fill: #0969da; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; font-weight: 500; }
+    .eyebrow { fill: #0969da; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; }
+    .name { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -0.02em; }
+    .role { fill: #57606a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 400; }
+    .pill-bg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .pill-text { fill: #24292f; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; }
+    .dot { fill: #0969da; }
 
     @media (prefers-color-scheme: dark) {
       .bg { fill: #0d1117; stroke: #30363d; }
-      .line { stroke: #21262d; opacity: 0.9; }
-      .dot { fill: #58a6ff; }
+      .grid-line { stroke: #21262d; stroke-width: 0.75; opacity: 0.85; }
       .accent { fill: #58a6ff; }
-      .greeting { fill: #f0f6fc; }
-      .sub { fill: #8b949e; }
-      .handle { fill: #58a6ff; }
+      .eyebrow { fill: #58a6ff; }
+      .name { fill: #f0f6fc; }
+      .role { fill: #8b949e; }
+      .pill-bg { fill: #161b22; stroke: #30363d; }
+      .pill-text { fill: #c9d1d9; }
+      .dot { fill: #58a6ff; }
     }
   </style>
 
-  <rect class="bg" x="0.5" y="0.5" width="959" height="167" rx="12" />
+  <!-- Card Background -->
+  <rect class="bg" x="0.5" y="0.5" width="959" height="189" rx="10" />
 
-  <!-- Subtle minimal node accent on the right -->
-  <g opacity="0.65">
-    <line class="line" x1="740" y1="54" x2="825" y2="96" />
-    <line class="line" x1="825" y1="96" x2="896" y2="48" />
-    <line class="line" x1="825" y1="96" x2="880" y2="128" />
-    <circle class="dot" cx="740" cy="54" r="3" opacity="0.5" />
-    <circle class="dot" cx="825" cy="96" r="4" opacity="0.85" />
-    <circle class="dot" cx="896" cy="48" r="2.5" opacity="0.45" />
-    <circle class="dot" cx="880" cy="128" r="2.5" opacity="0.4" />
+  <!-- Subtle Geometric Grid Accent (Right Side) -->
+  <g opacity="0.7">
+    <line class="grid-line" x1="720" y1="0" x2="720" y2="190" />
+    <line class="grid-line" x1="780" y1="0" x2="780" y2="190" />
+    <line class="grid-line" x1="840" y1="0" x2="840" y2="190" />
+    <line class="grid-line" x1="900" y1="0" x2="900" y2="190" />
+    <line class="grid-line" x1="680" y1="48" x2="960" y2="48" />
+    <line class="grid-line" x1="680" y1="96" x2="960" y2="96" />
+    <line class="grid-line" x1="680" y1="144" x2="960" y2="144" />
+    <circle class="dot" cx="780" cy="48" r="2.5" opacity="0.55" />
+    <circle class="dot" cx="840" cy="96" r="2.5" opacity="0.8" />
+    <circle class="dot" cx="900" cy="144" r="2.5" opacity="0.45" />
+    <circle class="dot" cx="720" cy="144" r="2" opacity="0.35" />
   </g>
 
-  <rect class="accent" x="0" y="28" width="4" height="112" rx="2" />
+  <!-- Left Subtle Blue Accent Bar -->
+  <rect class="accent" x="0" y="0" width="4" height="190" rx="2" />
 
-  <text class="handle" x="48" y="54">@rishabhtcodes</text>
-  <text class="greeting" x="48" y="96">Hey, I'm Rishabh</text>
-  <text class="sub" x="48" y="128">Turning ideas into useful, thoughtful software for the web.</text>
+  <!-- Content -->
+  <text class="eyebrow" x="48" y="54">SOFTWARE DEVELOPMENT ENGINEER</text>
+  <text class="name" x="48" y="102">Rishabh Kumar Tiwari</text>
+  <text class="role" x="48" y="135">Full Stack Developer · Backend Systems · REST APIs · Practical AI Apps</text>
+
+  <!-- Compact Status Pill -->
+  <g transform="translate(706, 77)">
+    <rect class="pill-bg" width="210" height="36" rx="18" />
+    <circle class="dot" cx="22" cy="18" r="4" />
+    <text class="pill-text" x="38" y="22">B.Tech CSE · July 2027</text>
+  </g>
 </svg>

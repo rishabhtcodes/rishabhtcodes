@@ -1,99 +1,100 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Hey, I'm Rishabh — @rishabhtcodes" />
+  <img src="./banner.svg" width="100%" alt="Rishabh Kumar Tiwari — Software Development Engineer and Full Stack Developer" />
 </div>
 
-<br />
-
-Hey, I'm **Rishabh** 👋
-
-I'm a developer who enjoys turning rough ideas into useful digital products. I spend most of my time exploring how web apps, APIs, and databases fit together—and building things that people can actually open, try, and enjoy using.
-
-Take a look around, explore what I've been building, and feel free to say hello.
-
----
-
-### What I'm Building
-
-Right now, I enjoy spending time at the intersection of full-stack web development and practical backend engineering—designing clean APIs, working with database-driven apps, and experimenting with new tools and AI integrations that solve everyday problems rather than just chasing hype.
-
----
-
-### Things I've Built
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong><a href="https://github.com/rishabhtcodes/ai-resume-analyzer">AI Resume Analyzer</a></strong>
-      <br /><br />
-      Drop in a PDF resume and a job description to see how well you match, spot missing keywords, and sharpen weak bullet points—all parsed right in your browser.
-      <br /><br />
-      <sub>React · TypeScript · Cloudflare Workers · D1 · Gemini API</sub>
-      <br /><br />
-      <a href="https://ai-resume-analyzer.rishabhtcodes.workers.dev">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/rishabhtcodes/ai-resume-analyzer">Source Code</a>
-      <br /><br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong><a href="https://github.com/rishabhtcodes/JanBhasha">JanBhasha (जनभाषा)</a></strong>
-      <br /><br />
-      A translation platform built to help Indian government departments bring official documents into regional languages without losing exact terminology.
-      <br /><br />
-      <sub>Laravel · PHP · React · Vite · Docker</sub>
-      <br /><br />
-      <a href="https://jan-bhasha.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/rishabhtcodes/JanBhasha">Source Code</a>
-      <br /><br />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br />
-      <strong><a href="https://github.com/rishabhtcodes/ai-fake-news-detector">VeriScan AI</a></strong>
-      <br /><br />
-      Paste a headline or article to check its credibility, bias intensity, and manipulation signals—with clear reasoning instead of a black-box score.
-      <br /><br />
-      <sub>React · Vite · Tailwind CSS · Cloudflare Workers · D1</sub>
-      <br /><br />
-      <a href="https://ai-fake-news-detector.pages.dev">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/rishabhtcodes/ai-fake-news-detector">Source Code</a>
-      <br /><br />
-    </td>
-    <td width="50%" valign="top">
-      <br />
-      <strong><a href="https://github.com/rishabhtcodes/Ty-pex">Ty-pex</a></strong>
-      <br /><br />
-      A minimalist typing coach with real-time WPM graphs, coding-syntax drills, and synthesized mechanical switch sounds built natively with the Web Audio API.
-      <br /><br />
-      <sub>React · TypeScript · Vite · CSS · Web Audio API</sub>
-      <br /><br />
-      <a href="https://ty-pex.vercel.app/">Live Demo</a> &nbsp;·&nbsp; <a href="https://github.com/rishabhtcodes/Ty-pex">Source Code</a>
-      <br /><br />
-    </td>
-  </tr>
-</table>
-
-<p>
-  Curious to see more? Browse the rest of my experiments in <a href="https://github.com/rishabhtcodes?tab=repositories">my repositories</a>.
-</p>
-
----
-
-### Technologies I Enjoy Working With
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,django,python,js,cpp,php,laravel,tailwind,mysql,mongodb,postgres,git&perline=12" alt="React, Django, Python, JavaScript, C++, PHP, Laravel, Tailwind CSS, MySQL, MongoDB, PostgreSQL, and Git" />
-</p>
-
----
-
-### Let's Connect
-
-I'm always interested in opportunities where I can learn, contribute, build meaningful products, and grow as a software developer.
-
-If something I've built catches your attention—or you think I could be a good fit for your team—I'd genuinely love to hear from you. I'm open to opportunities and good conversations.
-
-<p>
-  <a href="https://www.linkedin.com/in/rishabhtcodes/">LinkedIn</a> &nbsp;·&nbsp;
+<p align="center">
   <a href="https://rishabhtcodes.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="mailto:rishabhtiwari3538@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/rishabhtcodes">GitHub</a>
+  <a href="https://www.linkedin.com/in/rishabhtcodes/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/rishabhtcodes">GitHub</a> &nbsp;·&nbsp;
+  <a href="mailto:rishabhtiwari3538@gmail.com">Email</a>
 </p>
+
+<p align="center">
+  I build reliable full-stack web applications, REST APIs, and database-backed systems using React, Django, Node.js, and Laravel.
+</p>
+
+---
+
+## About Me
+
+I am a **B.Tech Computer Science and Engineering** student at **Lovely Professional University** (expected graduation: **July 2027**) and a former **IT Intern at Hindalco Industries Limited** (Renukoot, Uttar Pradesh).
+
+- **Focus areas:** Full-stack development, backend engineering, REST API design, relational and NoSQL databases, and practical LLM integrations (Gemini API).
+- **Currently building:** Serverless AI-powered web tools on Cloudflare Workers and D1, alongside full-stack Django and React applications.
+- **Exploring:** Edge architectures, API reliability with multi-provider fallback pipelines, and performance-focused frontend engineering.
+
+---
+
+## Technical Skills
+
+**Languages**  
+![Languages](https://skillicons.dev/icons?i=cpp,python,c,java,js,php,html,css&perline=8)
+
+**Frameworks & Libraries**  
+![Frameworks](https://skillicons.dev/icons?i=react,django,nodejs,laravel,tailwind,vite&perline=6)  
+`Django REST Framework` &nbsp; `Gemini API`
+
+**Databases & Tools**  
+![Databases and Tools](https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,postman,vscode,ubuntu&perline=8)
+
+---
+
+## Featured Projects
+
+### [AI Resume Analyzer (ATS Checker)](https://github.com/rishabhtcodes/ai-resume-analyzer) · [Live Demo](https://ai-resume-analyzer.rishabhtcodes.workers.dev)
+Full-stack serverless ATS checker that parses PDF resumes directly in the browser, scores compatibility against job descriptions, identifies missing keywords, and rewrites bullet points with persistent scan history.
+- **Stack:** React, TypeScript, Vite, Tailwind CSS, Cloudflare Workers, Hono, Cloudflare D1, Groq / Gemini API
+- **Highlights:** Client-side PDF extraction (`pdfjs-dist`), 0–100 match scoring, automatic LLM provider fallback, and edge database persistence.
+
+### [VeriScan AI — Fake News Detector](https://github.com/rishabhtcodes/ai-fake-news-detector) · [Live Demo](https://ai-fake-news-detector.pages.dev)
+Web application that analyzes news headlines and article text for factual credibility, bias intensity, and manipulation signals, returning structured verdicts (`Real`, `Fake`, or `Misleading`) with detailed reasoning.
+- **Stack:** React, Vite, Tailwind CSS, Cloudflare Workers, Hono, Cloudflare D1, Groq / Gemini API
+- **Highlights:** Structured JSON analysis API, session-scoped verdict history, and interactive analytics visualizations.
+
+### [JanBhasha (जनभाषा)](https://github.com/rishabhtcodes/JanBhasha) · [Live Demo](https://jan-bhasha.vercel.app/)
+Multi-tenant SaaS translation platform built for Indian government departments to translate official documents and circulars into regional languages while preserving domain-specific terminology.
+- **Stack:** Laravel, PHP, Blade, React, Vite, JavaScript, Docker
+- **Highlights:** Custom glossary engine for consistent official terms, API-key authenticated REST API, and separate admin/translator dashboard.
+
+### [Ty-pex — Typing Coach & Analytics](https://github.com/rishabhtcodes/Ty-pex) · [Live Demo](https://ty-pex.vercel.app/)
+Minimalist typing practice app focused on speed and accuracy diagnostics, featuring multiple practice modes, themes, and zero-latency mechanical switch sound synthesis.
+- **Stack:** React, TypeScript, Vite, CSS, Web Audio API
+- **Highlights:** Real-time SVG WPM and error graphs, time/words/zen/coding-syntax modes, and local progress history.
+
+### [DevTelemetry — Edge Observability Sandbox](https://github.com/rishabhtcodes/devtelemetry) · [Live Demo](https://devtelemetry.vercel.app)
+Interactive observability frontend and synthetic telemetry sandbox featuring endpoint probing, latency and 5xx outage simulation, and WebGL visualizations.
+- **Stack:** React, JavaScript, Vite, Tailwind CSS, Three.js
+- **Highlights:** Real-time stress-simulation controls, responsive layout, and high-contrast light/dark theme parity.
+
+> More projects in progress and backend/ML coursework are available across my [repositories](https://github.com/rishabhtcodes?tab=repositories), including [PassGuard](https://github.com/rishabhtcodes/Password-Strength-Detector), [TaskSprint](https://github.com/rishabhtcodes/Project_Management_System), [EcoPulse](https://github.com/rishabhtcodes/EcoPulse), and [WebIn](https://github.com/rishabhtcodes/WebIn).
+
+---
+
+## Experience & Achievements
+
+- **Former IT Intern** — Hindalco Industries Limited, Renukoot, Uttar Pradesh, India
+- **Top 10** — *Hack-Verse* Intra-University Hackathon
+- **Rank 4** — *Concoction* Tech Fusion Hackathon
+- **Community Volunteer** — Contributed to *Chhalaang NGO* supporting education for rural children
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=rishabhtcodes&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" alt="Rishabh Kumar Tiwari GitHub statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rishabhtcodes&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Most used programming languages on GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/58a6ff/rishabhtcodes" width="100%" alt="GitHub contribution chart for rishabhtcodes" />
+</p>
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/rishabhtcodes](https://www.linkedin.com/in/rishabhtcodes/)
+- **Portfolio:** [rishabhtcodes.vercel.app](https://rishabhtcodes.vercel.app/)
+- **GitHub:** [github.com/rishabhtcodes](https://github.com/rishabhtcodes)
+- **Email:** [rishabhtiwari3538@gmail.com](mailto:rishabhtiwari3538@gmail.com)
